@@ -87,7 +87,7 @@
     <ul>
       <li>What you share in Distora goes to <b>one person</b>: the partner you pair with.</li>
       <li>We <b>never sell</b> your data and there are <b>no ads</b> in Distora.</li>
-      <li>Location is <b>approximate</b>, optional, and only used for the distance between you two.</li>
+      <li>Location is <b>optional</b>, shared only with your partner, and used for the distance between you two and to time your dates.</li>
       <li>Usage statistics contain <b>no personal content</b>, and you can switch them off in the app.</li>
       <li>You can delete your account in the app at any time.</li>
     </ul>
@@ -141,7 +141,7 @@
     </tr>
     <tr>
       <td>Location</td>
-      <td>An approximate position, used only to calculate the distance between you and your partner and to work out when the two of you are together (to time your dates and show when you were last together). See
+      <td>Your phone's location, using its low‑power setting (usually accurate to around a city block), used only to calculate the distance between you and your partner and to work out when the two of you are together (to time your dates and show when you were last together). See
         <a href="#location">Section 2</a> for detail — this is only collected if you turn it on.</td>
     </tr>
     <tr>
@@ -177,12 +177,12 @@
     features, no location is ever collected.
   </p>
   <ul>
-    <li>We collect an <b>approximate</b> position (not high‑precision GPS) from your phone.</li>
+    <li>We use your phone's <b>low‑power location</b> setting (network and Wi‑Fi based, not continuous high‑precision GPS). The position is usually accurate to around a city block rather than an exact spot, and is stored rounded to about 10 metres.</li>
     <li>On Android and iOS, you may be asked to allow location <b>"Always"</b> rather than only while the app is
       open. This is so the Distance widget on your home screen can keep updating while the app is in the
       background or closed. You can decline this and use "While using the app" instead, or turn location off
       entirely, at any time in your phone's Settings.</li>
-    <li>Your location is shared with exactly <b>one</b> person: the partner you're paired with. We do not use it
+    <li>Your location is shared with exactly <b>one</b> person: the partner you're paired with. It appears to your partner as the distance between you and as a position on the in‑app globe. We do not use it
       for advertising, analytics, or anything else, and we do not sell it.</li>
     <li>Turning location off stops new updates; it doesn't retroactively delete a distance value already shown to
       your partner, but no further location is collected or shared.</li>
@@ -219,7 +219,7 @@
     <tr><th>Service</th><th>What it's used for</th></tr>
     <tr><td>Google Firebase</td><td>Authentication, the database that stores your account and shared content
       (including photos you send to the frame and chat messages), delivering push notifications, and Firebase
-      Analytics for the anonymous usage statistics described above.</td></tr>
+      Analytics for the anonymous usage statistics described above, and Firebase Remote Config for app settings and tests (for example, which version of a screen is shown).</td></tr>
     <tr><td>Google Sign‑In</td><td>The sign‑in method ("Continue with Google").</td></tr>
     <tr><td>RevenueCat</td><td>Processes and verifies Distora Pro subscriptions.</td></tr>
     <tr><td>Cloudflare</td><td>Runs a small server ("relay") we operate that triggers push notifications and
